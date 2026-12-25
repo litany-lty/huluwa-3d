@@ -70,7 +70,7 @@ assets/       角色、道具、场景、特效贴图与音乐音效
 本项目是**非商业**的粉丝致敬作品，献给上海美术电影制片厂 1986 年出品的《葫芦兄弟》。
 原作角色、造型与主题曲的权利归原权利方所有。
 
-- `src/`、`tools/`、`index.html`、`gallery.html`、`style.css` 的代码以 **MIT** 协议开源。
-- `assets/` 中的 2D/3D 与音频素材是基于原作的二次创作，**不在 MIT 协议范围内**（见 [NOTICE](NOTICE)），仅供学习和非商业用途。如权利方认为不妥，请提 issue 联系，我会及时处理。
+- `src/`、`tools/`、`index.html`、`gallery.html`、`style.css` 的代码采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（禁止 Anthropic 及其旗下模型使用）。
+- `assets/` 中的 2D/3D 与音频素材是基于原作的二次创作，**不在 MITNC-1.0 协议范围内**（见 [NOTICE](NOTICE)），仅供学习和非商业用途。如权利方认为不妥，请提 issue 联系，我会及时处理。
 
-This is a non-commercial fan tribute. Code is MIT licensed; files in `assets/` are fan-made derivatives of the original work and are not covered by the MIT license.
+This is a non-commercial fan tribute. Code is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE); files in `assets/` are fan-made derivatives of the original work and are not covered by the MITNC-1.0 license.
